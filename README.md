@@ -22,8 +22,7 @@ student accounts. A university team project, later given a full access-control r
 
 ## How I work
 
-I use Claude, an AI assistant, to write most of the code. Each project says so, and says what it can't do as well as
-what it can.
+Each project says what it can't do as well as what it can.
 
 ## Contact
 
